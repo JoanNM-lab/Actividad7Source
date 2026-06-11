@@ -3,7 +3,7 @@ package es.dsw.models;
 public class Alumno {
 	private String nombre, appelido1, apellido2, nif;
 
-	public void Profesor(String nombre, String appelido1, String apellido2, String nif) {
+	public Alumno(String nombre, String appelido1, String apellido2, String nif) {
 		this.nombre = nombre;
 		this.appelido1 = appelido1;
 		this.apellido2 = apellido2;
